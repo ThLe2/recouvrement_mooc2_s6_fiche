@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Les étapes de la saisie sur salaire — Recouvrement — MOOC 2 · L'exécution du titre exécutoire</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}thead th:first-child{width:22%}
+@page{size:A4;margin:12mm 12mm 16mm;@bottom-center{content:"TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A";font-family:Nunito,Helvetica,Arial,sans-serif;font-size:8pt;color:#8A7A85}}
+@media print{footer{display:none}.enc,tr,.etape,ul.p li{break-inside:avoid}.carte{padding:12px 16px;margin:10px 0}h2{break-after:avoid}body{font-size:10.5pt}.wrap{padding-bottom:0}h2{margin-top:18px}}
+.etapes{list-style:none;padding:0;margin:8px 0;counter-reset:e}
+.etape{padding:10px 0 10px 44px;border-bottom:1px solid var(--filet);position:relative}
+.etape:last-child{border-bottom:none}
+.etape .n{position:absolute;left:0;top:10px;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;background:var(--prune);color:#fff;font-weight:800}
+.etape .t{font-weight:800;color:var(--prune-fonce);display:inline}
+.etape .d{font-size:14.8px;margin-top:3px}
+.etape .delai{display:inline-block;margin-left:10px;font-size:12.5px;font-weight:700;color:#8A6418;background:#FCF8F0;border:1px solid #EEDDB8;border-radius:12px;padding:1px 10px}
+ul.p{margin:6px 0;padding-left:20px}ul.p li{margin:5px 0}
+</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Recouvrement — MOOC 2 · L'exécution du titre exécutoire</div><h1>Les étapes de la saisie sur salaire</h1><p class="sous">La procédure réformée au 1er juillet 2025, du commandement de payer à la mainlevée</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="recouvrement_mooc2_s6_fiche.pdf" download>⬇ Télécharger la fiche en PDF</a>
+
+<div class="enc"><span class="t">DEPUIS LE 1ER JUILLET 2025</span>La saisie des rémunérations est menée par le <b>commissaire de justice</b>, sans requête ni audience préalable devant le juge. Le juge de l'exécution n'intervient qu'en cas de contestation, et le greffe ne reçoit plus les fonds.</div>
+<h2><span class="num">1 ·</span>Les étapes, du commandement à la mainlevée</h2>
+<div class="carte"><ol class="etapes"><li class="etape"><div class="n">1</div><span class="t">Commandement de payer</span><div class="d">Signifié au salarié débiteur, à la demande du créancier muni d'un titre exécutoire, par le commissaire de justice.</div></li><li class="etape"><div class="n">2</div><span class="t">Inscription au registre numérique</span><span class=delai>⏱ le jour même ou J+1 ouvrable</span><div class="d">Le commissaire de justice inscrit le commandement au registre numérique des saisies des rémunérations, tenu par la Chambre nationale des commissaires de justice.</div></li><li class="etape"><div class="n">3</div><span class="t">Paiement, accord ou contestation</span><span class=delai>⏱ 1 mois</span><div class="d">Le salarié peut payer, rechercher un accord avec le créancier ou contester devant le juge de l'exécution. Seule une contestation formée dans ce mois suspend la procédure ; plus tard, elle reste possible mais ne suspend pas la saisie. En cas de contestation, c'est le juge qui autorise la saisie, pour la part non contestée de la dette.</div></li><li class="etape"><div class="n">4</div><span class="t">Désignation du commissaire de justice répartiteur</span><div class="d">À défaut de paiement ou d'accord, le créancier fait désigner un répartiteur par la Chambre nationale des commissaires de justice. C'est lui qui recevra et répartira les fonds.</div></li><li class="etape"><div class="n">5</div><span class="t">Signification du procès-verbal de saisie</span><span class=delai>⏱ sous 3 mois</span><div class="d">Signifié à l'employeur (tiers saisi), accompagné d'un certificat attestant que le débiteur n'a pas contesté dans le mois (art. R. 212-1-11), dans les 3 mois du commandement ; sinon, le commandement n'est plus valable.</div></li><li class="etape"><div class="n">6</div><span class="t">Dénonciation au débiteur</span><span class=delai>⏱ sous 8 jours</span><div class="d">L'acte de saisie est dénoncé au salarié débiteur, à peine de caducité de la saisie (art. R. 212-1-15).</div></li><li class="etape"><div class="n">7</div><span class="t">Renseignements fournis par l'employeur</span><span class=delai>⏱ sous 15 jours</span><div class="d">Situation du salarié, rémunération, autres saisies ou cessions en cours, adressés au commissaire de justice répartiteur.</div></li><li class="etape"><div class="n">8</div><span class="t">Retenue mensuelle selon le barème</span><span class=delai>⏱ signalement sous 8 jours</span><div class="d">Chaque mois, l'employeur retient la fraction saisissable et la reverse au répartiteur, qui paie le ou les créanciers. Tout événement qui suspend la saisie ou y met fin (départ du salarié…) est signalé au répartiteur.</div></li><li class="etape"><div class="n">9</div><span class="t">Mainlevée</span><div class="d">La dette réglée, la mainlevée met fin à la saisie : le répartiteur en informe l'employeur et radie la saisie du registre. Un éventuel trop-perçu est remboursé au salarié par le répartiteur.</div></li></ol></div>
+<h2><span class="num">2 ·</span>Ce que l'employeur retient</h2>
+<div class="carte">
+<ul class="p">
+<li>La fraction saisissable se calcule sur la <b>rémunération nette</b>, selon un barème par tranches revalorisé chaque année par décret (art. L. 3252-2 et R. 3252-2 C. trav.).</li>
+<li>Les seuils du barème sont relevés pour chaque <b>personne à charge</b>.</li>
+<li>Il reste toujours au salarié une somme égale au <b>RSA d'une personne seule</b> (fraction absolument insaisissable).</li>
+</ul>
+<div class="enc ci"><span class="t">VALEURS EN VIGUEUR</span>Barème 2026 : décret n° 2025-1299 du 24 décembre 2025. Fraction insaisissable : 651,69 € depuis le 1er avril 2026. Ces montants changent chaque année : vérifiez-les avant toute application.</div>
+</div>
+<p style="font-size:13px;color:var(--gris-moyen)">Sources : art. L. 212-1 et s., R. 212-1 et s. CPCE · loi n° 2023-1059 du 20 novembre 2023 · décret n° 2025-125 du 12 février 2025 · service-public.gouv.fr (fiche F2319).</p>
+
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
